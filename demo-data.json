@@ -2,7 +2,7 @@
   "format": "FreeDiveWorld.demo/1",
   "kind": "sample",
   "day": "2026-12-26",
-  "savedAt": "2026-12-26T15:06:24.863Z",
+  "savedAt": "2026-12-26T16:14:59.134Z",
   "data": {
     "connections": {
       "mira": {
@@ -2511,7 +2511,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798296804863,
+            "sentAt": 1798300919134,
             "date": "2026-12-26",
             "text": "Мира, привет!",
             "read": true
@@ -2521,7 +2521,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798296864863,
+            "sentAt": 1798300979134,
             "date": "2026-12-26",
             "text": "Посмотришь разворот?",
             "read": true,
@@ -2541,7 +2541,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798297044863,
+            "sentAt": 1798301159134,
             "date": "2026-12-26",
             "text": "Ты про эту тренировку?\n#/student/nika/session/practice-nika-1",
             "read": true
@@ -2551,7 +2551,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798297164863,
+            "sentAt": 1798301279134,
             "date": "2026-12-26",
             "text": "Да, второй заплыв.",
             "read": false
@@ -2561,7 +2561,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798297224863,
+            "sentAt": 1798301339134,
             "date": "2026-12-26",
             "text": "Отметила момент, который хотела обсудить.",
             "read": false
@@ -2627,7 +2627,7 @@
         },
         "clipLinks": [
           {
-            "id": "26825db1-d726-4ba1-b569-5d96d90e36a9",
+            "id": "96d0dbfc-6fd1-4f4e-967b-974c775cb1c1",
             "clip": {
               "video": "nika-example",
               "from": 4,
@@ -3364,7 +3364,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798293924863,
+            "sentAt": 1798298039134,
             "date": "2026-12-26",
             "text": "Лев, привет! Подойдёт утренняя группа?",
             "read": true
@@ -3374,7 +3374,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798295544863,
+            "sentAt": 1798299659134,
             "date": "2026-12-26",
             "text": "Да, мне удобно.",
             "read": false
@@ -3384,7 +3384,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798295724863,
+            "sentAt": 1798299839134,
             "date": "2026-12-26",
             "text": "Мы завтра в бассейне?",
             "read": false
@@ -3460,14 +3460,14 @@
         "date": "2026-12-26",
         "author": "mira",
         "recipient": "ilya",
-        "text": "#/clip/26825db1-d726-4ba1-b569-5d96d90e36a9"
+        "text": "#/clip/96d0dbfc-6fd1-4f4e-967b-974c775cb1c1"
       },
       {
         "id": "example-dm-0",
         "author": "admin",
         "recipient": "mira",
         "text": "Мира, добрый день! Пришлёте видео для встречи?",
-        "sentAt": 1798284384863,
+        "sentAt": 1798288499134,
         "date": "2026-12-26",
         "read": true
       },
@@ -3476,7 +3476,7 @@
         "author": "mira",
         "recipient": "admin",
         "text": "Добрый день! Вот короткая запись с занятия.",
-        "sentAt": 1798286664863,
+        "sentAt": 1798290779134,
         "date": "2026-12-26",
         "read": false,
         "file": {
@@ -3490,7 +3490,7 @@
         "author": "admin",
         "recipient": "mira",
         "text": "Спасибо, посмотрю!",
-        "sentAt": 1798288344863,
+        "sentAt": 1798292459134,
         "date": "2026-12-26",
         "read": false
       },
@@ -3499,7 +3499,7 @@
         "author": "lev",
         "recipient": "admin",
         "text": "Как записаться на встречу клуба?",
-        "sentAt": 1798289784863,
+        "sentAt": 1798293899134,
         "date": "2026-12-26",
         "read": false
       },
@@ -3508,7 +3508,7 @@
         "author": "admin",
         "recipient": "nika",
         "text": "Встречаемся в субботу у бассейна.",
-        "sentAt": 1798292484863,
+        "sentAt": 1798296599134,
         "date": "2026-12-26",
         "read": true
       },
@@ -3517,7 +3517,7 @@
         "author": "nika",
         "recipient": "admin",
         "text": "Спасибо, буду!",
-        "sentAt": 1798292904863,
+        "sentAt": 1798297019134,
         "date": "2026-12-26",
         "read": false
       },
@@ -3526,7 +3526,7 @@
         "author": "sasha",
         "recipient": "nika",
         "text": "Увидимся завтра?",
-        "sentAt": 1798295004863,
+        "sentAt": 1798299119134,
         "date": "2026-12-26",
         "read": false
       },
@@ -3535,7 +3535,7 @@
         "author": "ilya",
         "recipient": "lev",
         "text": "Увидимся на занятии!",
-        "sentAt": 1798293204863,
+        "sentAt": 1798297319134,
         "date": "2026-12-26",
         "read": false
       },
@@ -3544,7 +3544,7 @@
         "author": "admin",
         "recipient": "sasha",
         "text": "Саша, добро пожаловать в клуб!",
-        "sentAt": 1798291644863,
+        "sentAt": 1798295759134,
         "date": "2026-12-26",
         "read": false
       }
