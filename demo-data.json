@@ -1,0 +1,3554 @@
+{
+  "format": "FreeDiveWorld.demo/1",
+  "kind": "sample",
+  "day": "2026-12-26",
+  "savedAt": "2026-12-26T15:06:24.863Z",
+  "data": {
+    "connections": {
+      "mira": {
+        "studentId": "sasha",
+        "status": "pending",
+        "grants": [],
+        "revision": 0
+      },
+      "ilya": {
+        "studentId": "sasha",
+        "status": "pending",
+        "grants": [],
+        "revision": 0
+      }
+    },
+    "sessions": [
+      {
+        "id": "demo-1",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-25",
+        "environment": "pool",
+        "discipline": "DYN",
+        "attempts": [
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 30,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "Сегодня занятие прошло в другом бассейне.",
+        "comments": [],
+        "gearItems": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {},
+            "kitId": "sample-pool",
+            "kitName": "Для бассейна",
+            "kitRevision": 1
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {},
+            "kitId": "sample-pool",
+            "kitName": "Для бассейна",
+            "kitRevision": 1
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка",
+          "technique": "Биласты",
+          "poolLength": 25,
+          "waterType": "Пресная"
+        },
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      },
+      {
+        "id": "demo-2",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-23",
+        "environment": "sea",
+        "discipline": "CWT",
+        "attempts": [
+          {
+            "value": 9,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 10,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins",
+          "wetsuit"
+        ],
+        "notes": "",
+        "comments": [
+          {
+            "id": "note-1",
+            "coachId": "mira",
+            "text": "Вижу обе попытки и комплект снаряжения в записи.",
+            "date": "2026-12-24"
+          }
+        ]
+      },
+      {
+        "id": "demo-3",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-21",
+        "environment": "pool",
+        "discipline": "STA",
+        "attempts": [
+          {
+            "value": 45,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 50,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-4",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-18",
+        "environment": "pool",
+        "discipline": "DYN",
+        "attempts": [
+          {
+            "value": 20,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-5",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-15",
+        "environment": "dry",
+        "discipline": "STA",
+        "attempts": [
+          {
+            "value": 40,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-6",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-13",
+        "environment": "pool",
+        "discipline": "DYN",
+        "attempts": [
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 20,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-7",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-10",
+        "environment": "sea",
+        "discipline": "CWT",
+        "attempts": [
+          {
+            "value": 10,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 8,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins",
+          "wetsuit"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-8",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-06",
+        "environment": "pool",
+        "discipline": "DYN",
+        "attempts": [
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 30,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-9",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-03",
+        "environment": "dry",
+        "discipline": "STA",
+        "attempts": [
+          {
+            "value": 50,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 45,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-10",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-02",
+        "environment": "pool",
+        "discipline": "DYN",
+        "attempts": [
+          {
+            "value": 30,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "demo-11",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-11-29",
+        "environment": "pool",
+        "discipline": "STA",
+        "attempts": [
+          {
+            "value": 40,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 45,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 40,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "notes": "",
+        "comments": []
+      },
+      {
+        "id": "practice-sasha-2",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-24",
+        "environment": "sea",
+        "discipline": "CWT",
+        "notes": "Утром у буя было тихо. На видео хорошо виден трос.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 9,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 8,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка",
+          "place": "Бухта Маяка",
+          "visibility": 12
+        },
+        "equipment": [
+          "mask",
+          "bifins",
+          "wetsuit",
+          "line"
+        ],
+        "gearItems": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-wetsuit",
+            "kind": "wetsuit",
+            "label": "Гидрокостюм «Бухта»",
+            "category": "Гидрокостюмы",
+            "specs": {
+              "Толщина, мм": "3"
+            },
+            "source": "catalog",
+            "modelId": "wetsuit",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Толщина, мм": "3"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-line",
+            "kind": "leash",
+            "label": "Лиш «Течение»",
+            "category": "Аксессуары",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "line",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      },
+      {
+        "id": "practice-sasha-6",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-20",
+        "environment": "dry",
+        "discipline": "TECH",
+        "notes": "В зале разбирали движения рук перед зеркалом.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 4,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 4,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка"
+        },
+        "equipment": [],
+        "gearItems": [],
+        "safety": {}
+      },
+      {
+        "id": "practice-sasha-9",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-17",
+        "environment": "pool",
+        "discipline": "DYN",
+        "notes": "Впервые попали на крайнюю дорожку. У бортика было тесно.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 20,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 25,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка",
+          "poolLength": 25
+        },
+        "equipment": [
+          "mask",
+          "bifins"
+        ],
+        "gearItems": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      },
+      {
+        "id": "practice-sasha-14",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-12",
+        "environment": "sea",
+        "discipline": "FREE",
+        "notes": "У камней видели стайку серебристых рыб. На втором нырке она уже ушла.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 5,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 7,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Рекреация",
+          "place": "Белая гряда",
+          "waterTemp": 24
+        },
+        "equipment": [
+          "mask",
+          "bifins",
+          "wetsuit"
+        ],
+        "gearItems": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-wetsuit",
+            "kind": "wetsuit",
+            "label": "Гидрокостюм «Бухта»",
+            "category": "Гидрокостюмы",
+            "specs": {
+              "Толщина, мм": "3"
+            },
+            "source": "catalog",
+            "modelId": "wetsuit",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Толщина, мм": "3"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      },
+      {
+        "id": "practice-sasha-18",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-12-08",
+        "environment": "pool",
+        "discipline": "STA",
+        "notes": "Занимались вечером после основной группы.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 48,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 42,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка",
+          "waterTemp": 28
+        },
+        "equipment": [
+          "noseclip"
+        ],
+        "gearItems": [
+          {
+            "id": "sample-noseclip",
+            "kind": "noseclip",
+            "label": "Носовой зажим «Скат»",
+            "category": "Аксессуары",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "noseclip",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      },
+      {
+        "id": "practice-sasha-26",
+        "studentId": "sasha",
+        "createdBy": "sasha",
+        "date": "2026-11-30",
+        "environment": "sea",
+        "discipline": "CWT",
+        "notes": "У дальнего буя вода была заметно прозрачнее, чем у берега.",
+        "comments": [],
+        "attempts": [
+          {
+            "value": 8,
+            "source": "manual",
+            "verification": "unverified"
+          },
+          {
+            "value": 10,
+            "source": "manual",
+            "verification": "unverified"
+          }
+        ],
+        "context": {
+          "purpose": "Тренировка",
+          "place": "Бухта Маяка",
+          "visibility": 9
+        },
+        "equipment": [
+          "mask",
+          "bifins",
+          "wetsuit",
+          "line"
+        ],
+        "gearItems": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-wetsuit",
+            "kind": "wetsuit",
+            "label": "Гидрокостюм «Бухта»",
+            "category": "Гидрокостюмы",
+            "specs": {
+              "Толщина, мм": "3"
+            },
+            "source": "catalog",
+            "modelId": "wetsuit",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Толщина, мм": "3"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-line",
+            "kind": "leash",
+            "label": "Лиш «Течение»",
+            "category": "Аксессуары",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "line",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "safety": {
+          "buddy": "С партнёром",
+          "buddyRole": "Страхующий"
+        }
+      }
+    ],
+    "completed": [
+      "gear"
+    ],
+    "programAssignments": [],
+    "kits": [
+      {
+        "id": "sample-pool",
+        "ownerId": "sasha",
+        "name": "Для бассейна",
+        "revision": 1,
+        "items": [
+          {
+            "id": "sample-bifins",
+            "kind": "bifins",
+            "label": "Парные ласты «Прилив»",
+            "category": "Ласты",
+            "specs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "source": "catalog",
+            "modelId": "bifins",
+            "modelVersion": 1,
+            "catalogSpecs": {
+              "Материал лопасти": "Стеклопластик",
+              "Жёсткость": "Мягкая"
+            },
+            "specOverrides": {}
+          },
+          {
+            "id": "sample-mask",
+            "kind": "mask",
+            "label": "Маска «Лагуна»",
+            "category": "Маски и очки",
+            "specs": {},
+            "source": "catalog",
+            "modelId": "mask",
+            "modelVersion": 1,
+            "catalogSpecs": {},
+            "specOverrides": {}
+          }
+        ],
+        "history": []
+      }
+    ],
+    "assignments": [
+      {
+        "id": "sample-assignment",
+        "studentId": "sasha",
+        "coachId": "mira",
+        "lessonId": "gear",
+        "note": "Посмотри, как отметить снаряжение в дневнике."
+      }
+    ],
+    "messages": [
+      {
+        "id": "sample-message",
+        "author": "coach",
+        "coachId": "mira",
+        "studentId": "sasha",
+        "date": "2026-12-24",
+        "text": "Я добавила материал о снаряжении. Он уже появился в твоём плане."
+      }
+    ],
+    "personal": {
+      "mira": {
+        "ownerId": "mira",
+        "sessions": [
+          {
+            "id": "practice-mira-1",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-25",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Сняли поворот сбоку. Хочу обсудить положение рук на втором отрезке.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 30,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 20,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "place": "Бассейн «Лагуна»",
+              "poolLength": 25
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-mira-4",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-22",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "У песчаной косы на дне были видны полосы от волн. На третьем нырке заметила ската.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 6,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 5,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация",
+              "place": "Песчаная коса",
+              "visibility": 14,
+              "waterTemp": 25
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-mira-8",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-18",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "Сравнила две записи с занятия в зале. На видео сбоку лучше видно положение плеч.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 5,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 4,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-mira-13",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-13",
+            "environment": "sea",
+            "discipline": "CWT",
+            "notes": "Тренировались у края бухты. К концу занятия поднялась небольшая волна.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 9,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "place": "Тихая бухта",
+              "visibility": 11,
+              "waves": "Небольшая волна"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit",
+              "line"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-line",
+                "kind": "leash",
+                "label": "Лиш «Течение»",
+                "category": "Аксессуары",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "line",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-mira-16",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-10",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Вернулась в привычный бассейн после поездки. Занимались на первой дорожке.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "place": "Бассейн «Лагуна»",
+              "poolLength": 25
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-mira-24",
+            "studentId": "mira",
+            "createdBy": "mira",
+            "date": "2026-12-02",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "В длинном бассейне ориентировалась по разметке на дне.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 30,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 30,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "poolLength": 50
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          }
+        ],
+        "kits": [],
+        "connections": {
+          "ilya": {
+            "studentId": "mira",
+            "status": "pending",
+            "grants": [],
+            "revision": 0
+          }
+        },
+        "assignments": [],
+        "programAssignments": [],
+        "completed": [],
+        "messages": [],
+        "clipLinks": []
+      },
+      "ilya": {
+        "ownerId": "ilya",
+        "sessions": [
+          {
+            "id": "practice-ilya-1",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-25",
+            "environment": "sea",
+            "discipline": "CWT",
+            "notes": "Утреннее занятие у мыса. На второй записи в кадр попала стая рыб.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "place": "Мыс Ветра",
+              "visibility": 16,
+              "waterTemp": 23
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit",
+              "line"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-line",
+                "kind": "leash",
+                "label": "Лиш «Течение»",
+                "category": "Аксессуары",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "line",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-ilya-5",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-21",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Попробовал другую пару ласт. Отметил модель, чтобы потом найти её в дневнике.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 35,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "poolLength": 25
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-ilya-7",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-19",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "Вдоль рифа свет падал почти горизонтально. На песке получились чёткие тени.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 6,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация",
+              "place": "Восточный риф",
+              "visibility": 18
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-ilya-12",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-14",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "В зале записали движения на видео с двух ракурсов.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 3,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 5,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-ilya-18",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-08",
+            "environment": "sea",
+            "discipline": "CWT",
+            "notes": "После обеда у буя стало темнее. На видео трос виден до конца кадра.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "place": "Мыс Ветра",
+              "visibility": 10,
+              "waterTemp": 24
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit",
+              "line"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-line",
+                "kind": "leash",
+                "label": "Лиш «Течение»",
+                "category": "Аксессуары",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "line",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-ilya-23",
+            "studentId": "ilya",
+            "createdBy": "ilya",
+            "date": "2026-12-03",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "На соседней дорожке шла тренировка клуба. Вода у бортика была неспокойной.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 30,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 25,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка",
+              "poolLength": 50
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          }
+        ],
+        "kits": [],
+        "connections": {
+          "mira": {
+            "studentId": "ilya",
+            "status": "pending",
+            "grants": [],
+            "revision": 0
+          }
+        },
+        "assignments": [],
+        "programAssignments": [],
+        "completed": [],
+        "messages": [],
+        "clipLinks": []
+      },
+      "nika": {
+        "ownerId": "nika",
+        "sessions": [
+          {
+            "id": "practice-nika-1",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-25",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "Сняли движение сбоку. Хочу сравнить два фрагмента.",
+            "comments": [
+              {
+                "id": "first",
+                "coachId": "mira",
+                "text": "На двенадцатой секунде хорошо видна линия рук.",
+                "date": "2026-12-25"
+              },
+              {
+                "id": "demo-question",
+                "author": "nika",
+                "scope": "practice-nika-1",
+                "recipient": "mira",
+                "date": "2026-12-25",
+                "text": "Мира, как выглядит разворот на второй попытке?",
+                "clip": {
+                  "video": "nika-film1",
+                  "from": 12,
+                  "to": 19
+                }
+              }
+            ],
+            "attempts": [
+              {
+                "value": 6,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 7,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-nika-3",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-23",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "Сопоставили положения рук на двух записях.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 4,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 3,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-nika-6",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-20",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Разбор у бортика.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 20,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-nika-9",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-17",
+            "environment": "sea",
+            "discipline": "CWT",
+            "notes": "Течение было слабым.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 9,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit",
+              "line"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-line",
+                "kind": "leash",
+                "label": "Лиш «Течение»",
+                "category": "Аксессуары",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "line",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-nika-13",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-13",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Другая дорожка.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 20,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-nika-19",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-07",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "Посмотрели видео вместе с тренером.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 3,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-nika-25",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-01",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "Первая съёмка в бухте.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 5,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 7,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          }
+        ],
+        "work": [
+          {
+            "kind": "goal",
+            "id": "nika-goal",
+            "title": "Разобраться в технике плавания",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": null
+          },
+          {
+            "kind": "goal",
+            "id": "nika-offer",
+            "title": "Подготовиться к клубному старту",
+            "parent": null,
+            "version": 1,
+            "status": "pending",
+            "coach": "mira",
+            "notice": true
+          },
+          {
+            "kind": "project",
+            "id": "nika-mono",
+            "title": "Работа в моноласте",
+            "parent": "nika-goal",
+            "version": 1,
+            "status": "active",
+            "coach": "mira"
+          },
+          {
+            "kind": "project",
+            "id": "nika-arms",
+            "title": "Положение рук",
+            "parent": "nika-goal",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "notice": true
+          },
+          {
+            "kind": "plan",
+            "id": "nika-pool",
+            "title": "Техника и движение",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "projects": [
+              "nika-mono",
+              "nika-arms"
+            ],
+            "start": "2026-12-12",
+            "end": "2026-12-29",
+            "notice": true
+          },
+          {
+            "kind": "plan",
+            "id": "nika-sea",
+            "title": "Практика на открытой воде",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "projects": [
+              "nika-arms"
+            ],
+            "start": "2026-12-18",
+            "end": "2027-01-03"
+          },
+          {
+            "kind": "plan",
+            "id": "nika-log",
+            "title": "Знакомство с дневником",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "projects": [],
+            "start": "2026-11-30",
+            "end": "2026-12-12"
+          },
+          {
+            "kind": "workout",
+            "id": "nika-start",
+            "title": "Первая запись",
+            "parent": "nika-log",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "sessions": [
+              "practice-nika-19"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "nika-first",
+            "title": "Записать занятие",
+            "parent": "nika-log",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "workout": "nika-start",
+            "project": "",
+            "priority": "2",
+            "format": "Теория",
+            "feedback": "Запись вижу, спасибо!",
+            "sessions": [
+              "practice-nika-19"
+            ]
+          },
+          {
+            "kind": "workout",
+            "id": "nika-base",
+            "title": "Исходная техника",
+            "parent": "nika-pool",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "date": "2026-12-20",
+            "time": "10:00",
+            "sessions": [
+              "practice-nika-6"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "nika-baseline",
+            "title": "Сопоставить две попытки",
+            "parent": "nika-pool",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "workout": "nika-base",
+            "project": "nika-mono",
+            "priority": "2",
+            "format": "В бассейне",
+            "feedback": "Вижу разницу между попытками.",
+            "sessions": [
+              "practice-nika-6"
+            ]
+          },
+          {
+            "kind": "workout",
+            "id": "nika-today",
+            "title": "Движение в кадре",
+            "parent": "nika-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "date": "2026-12-26",
+            "time": "10:00",
+            "sessions": [
+              "practice-nika-1"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "nika-review",
+            "title": "Посмотреть разбор движения",
+            "parent": "nika-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "workout": "nika-today",
+            "project": "nika-mono",
+            "priority": "1",
+            "format": "Теория",
+            "lesson": "turn",
+            "note": "Обратите внимание на момент смены направления ласты."
+          },
+          {
+            "kind": "step",
+            "id": "nika-count",
+            "title": "Отметить повторения упражнения",
+            "parent": "nika-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "workout": "nika-today",
+            "project": "nika-arms",
+            "priority": "1",
+            "format": "На суше",
+            "metric": "TECH"
+          },
+          {
+            "kind": "workout",
+            "id": "nika-past",
+            "title": "Наблюдения у троса",
+            "parent": "nika-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "date": "2026-12-25",
+            "time": "14:00",
+            "sessions": [
+              "practice-nika-1"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "nika-clip",
+            "title": "Выбрать фрагмент для обсуждения",
+            "parent": "nika-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "workout": "nika-past",
+            "project": "nika-arms",
+            "priority": "2",
+            "format": "Открытая вода",
+            "lesson": "line"
+          },
+          {
+            "kind": "workout",
+            "id": "nika-later",
+            "title": "Сравнение записей",
+            "parent": "nika-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "date": "2026-12-26",
+            "time": "17:30",
+            "sessions": []
+          },
+          {
+            "kind": "step",
+            "id": "nika-compare",
+            "title": "Сравнить два фрагмента",
+            "parent": "nika-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "workout": "nika-later",
+            "project": "nika-arms",
+            "priority": "3",
+            "format": "Теория"
+          }
+        ],
+        "videos": [
+          {
+            "id": "nika-film1",
+            "ownerId": "nika",
+            "author": "mira",
+            "scope": "practice-nika-1",
+            "name": "Погружение в бухте",
+            "sample": true,
+            "date": "2026-12-25"
+          },
+          {
+            "id": "nika-example",
+            "ownerId": "nika",
+            "author": "nika",
+            "scope": "nika-today",
+            "date": "2026-12-26",
+            "name": "Движение в кадре",
+            "sample": true,
+            "tag": "Посмотреть разбор движения",
+            "target": "nika-review"
+          },
+          {
+            "id": "nika-old",
+            "ownerId": "nika",
+            "author": "nika",
+            "scope": "practice-nika-25",
+            "name": "Первая запись",
+            "sample": true,
+            "date": "2026-12-01"
+          }
+        ],
+        "messages": [
+          {
+            "id": "hi-nika",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "nika",
+            "sentAt": 1798296804863,
+            "date": "2026-12-26",
+            "text": "Мира, привет!",
+            "read": true
+          },
+          {
+            "id": "personal-nika",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "nika",
+            "sentAt": 1798296864863,
+            "date": "2026-12-26",
+            "text": "Посмотришь разворот?",
+            "read": true,
+            "file": {
+              "id": "personal-swim",
+              "sample": true,
+              "name": "В бассейне"
+            },
+            "clip": {
+              "video": "personal-swim",
+              "from": 12,
+              "to": 19
+            }
+          },
+          {
+            "id": "coach-nika",
+            "author": "coach",
+            "coachId": "mira",
+            "studentId": "nika",
+            "sentAt": 1798297044863,
+            "date": "2026-12-26",
+            "text": "Ты про эту тренировку?\n#/student/nika/session/practice-nika-1",
+            "read": true
+          },
+          {
+            "id": "chat1",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "nika",
+            "sentAt": 1798297164863,
+            "date": "2026-12-26",
+            "text": "Да, второй заплыв.",
+            "read": false
+          },
+          {
+            "id": "chat2",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "nika",
+            "sentAt": 1798297224863,
+            "date": "2026-12-26",
+            "text": "Отметила момент, который хотела обсудить.",
+            "read": false
+          }
+        ],
+        "assessments": [
+          {
+            "id": "nika-score0",
+            "author": "mira",
+            "scope": "practice-nika-25",
+            "skill": "Положение рук",
+            "status": "В процессе освоения",
+            "date": "2026-12-14",
+            "text": ""
+          },
+          {
+            "id": "nika-score1",
+            "author": "ilya",
+            "scope": "practice-nika-25",
+            "skill": "Положение рук",
+            "status": "Освоен",
+            "date": "2026-12-24",
+            "text": "Сравнили обе записи."
+          }
+        ],
+        "completed": [],
+        "kits": [],
+        "programAssignments": [],
+        "assignments": [
+          {
+            "id": "nika-lesson",
+            "studentId": "nika",
+            "coachId": "mira",
+            "lessonId": "turn",
+            "note": "Выберите момент для следующего обсуждения."
+          }
+        ],
+        "connections": {
+          "mira": {
+            "studentId": "nika",
+            "status": "active",
+            "revision": 1,
+            "grants": [
+              "history",
+              "comments",
+              "planning",
+              "analytics",
+              "progress"
+            ]
+          },
+          "ilya": {
+            "studentId": "nika",
+            "status": "active",
+            "revision": 1,
+            "grants": [
+              "history",
+              "comments",
+              "planning",
+              "analytics",
+              "progress"
+            ]
+          }
+        },
+        "clipLinks": [
+          {
+            "id": "26825db1-d726-4ba1-b569-5d96d90e36a9",
+            "clip": {
+              "video": "nika-example",
+              "from": 4,
+              "to": 10
+            }
+          }
+        ]
+      },
+      "lev": {
+        "ownerId": "lev",
+        "sessions": [
+          {
+            "id": "practice-lev-1",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-25",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "Сняли движение сбоку. Хочу сравнить два фрагмента.",
+            "comments": [
+              {
+                "id": "first",
+                "coachId": "mira",
+                "text": "На двенадцатой секунде хорошо видна линия рук.",
+                "date": "2026-12-25"
+              }
+            ],
+            "attempts": [
+              {
+                "value": 7,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-lev-3",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-23",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "Сопоставили положения рук на двух записях.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 5,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 4,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-lev-6",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-20",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Разбор у бортика.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-lev-9",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-17",
+            "environment": "sea",
+            "discipline": "CWT",
+            "notes": "Течение было слабым.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 9,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit",
+              "line"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-line",
+                "kind": "leash",
+                "label": "Лиш «Течение»",
+                "category": "Аксессуары",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "line",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-lev-13",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-13",
+            "environment": "pool",
+            "discipline": "DYN",
+            "notes": "Другая дорожка.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [
+              "mask",
+              "bifins"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          },
+          {
+            "id": "practice-lev-19",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-07",
+            "environment": "dry",
+            "discipline": "TECH",
+            "notes": "Посмотрели видео вместе с тренером.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 4,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Тренировка"
+            },
+            "equipment": [],
+            "gearItems": [],
+            "safety": {}
+          },
+          {
+            "id": "practice-lev-25",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-01",
+            "environment": "sea",
+            "discipline": "FREE",
+            "notes": "Первая съёмка в бухте.",
+            "comments": [],
+            "attempts": [
+              {
+                "value": 6,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "context": {
+              "purpose": "Рекреация"
+            },
+            "equipment": [
+              "mask",
+              "bifins",
+              "wetsuit"
+            ],
+            "gearItems": [
+              {
+                "id": "sample-bifins",
+                "kind": "bifins",
+                "label": "Парные ласты «Прилив»",
+                "category": "Ласты",
+                "specs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "source": "catalog",
+                "modelId": "bifins",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Материал лопасти": "Стеклопластик",
+                  "Жёсткость": "Мягкая"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-wetsuit",
+                "kind": "wetsuit",
+                "label": "Гидрокостюм «Бухта»",
+                "category": "Гидрокостюмы",
+                "specs": {
+                  "Толщина, мм": "3"
+                },
+                "source": "catalog",
+                "modelId": "wetsuit",
+                "modelVersion": 1,
+                "catalogSpecs": {
+                  "Толщина, мм": "3"
+                },
+                "specOverrides": {}
+              },
+              {
+                "id": "sample-mask",
+                "kind": "mask",
+                "label": "Маска «Лагуна»",
+                "category": "Маски и очки",
+                "specs": {},
+                "source": "catalog",
+                "modelId": "mask",
+                "modelVersion": 1,
+                "catalogSpecs": {},
+                "specOverrides": {}
+              }
+            ],
+            "safety": {
+              "buddy": "С партнёром",
+              "buddyRole": "Страхующий"
+            }
+          }
+        ],
+        "work": [
+          {
+            "kind": "goal",
+            "id": "lev-goal",
+            "title": "Научиться анализировать свои тренировки",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": null
+          },
+          {
+            "kind": "goal",
+            "id": "lev-offer",
+            "title": "Подготовиться к клубному старту",
+            "parent": null,
+            "version": 1,
+            "status": "pending",
+            "coach": "mira",
+            "notice": true
+          },
+          {
+            "kind": "project",
+            "id": "lev-mono",
+            "title": "Работа в моноласте",
+            "parent": "lev-goal",
+            "version": 1,
+            "status": "active",
+            "coach": "mira"
+          },
+          {
+            "kind": "project",
+            "id": "lev-arms",
+            "title": "Положение рук",
+            "parent": "lev-goal",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "notice": true
+          },
+          {
+            "kind": "plan",
+            "id": "lev-pool",
+            "title": "Техника и движение",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "projects": [
+              "lev-mono",
+              "lev-arms"
+            ],
+            "start": "2026-12-12",
+            "end": "2026-12-29",
+            "notice": true
+          },
+          {
+            "kind": "plan",
+            "id": "lev-sea",
+            "title": "Практика на открытой воде",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "projects": [
+              "lev-arms"
+            ],
+            "start": "2026-12-18",
+            "end": "2027-01-03"
+          },
+          {
+            "kind": "plan",
+            "id": "lev-log",
+            "title": "Знакомство с дневником",
+            "parent": null,
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "projects": [],
+            "start": "2026-11-30",
+            "end": "2026-12-12"
+          },
+          {
+            "kind": "workout",
+            "id": "lev-start",
+            "title": "Первая запись",
+            "parent": "lev-log",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "date": "2026-12-07",
+            "time": "16:00",
+            "sessions": [
+              "practice-lev-19"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "lev-first",
+            "title": "Записать занятие",
+            "parent": "lev-log",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "workout": "lev-start",
+            "project": "",
+            "priority": "2",
+            "format": "Теория",
+            "feedback": "Запись вижу, спасибо!",
+            "sessions": [
+              "practice-lev-19"
+            ]
+          },
+          {
+            "kind": "workout",
+            "id": "lev-base",
+            "title": "Исходная техника",
+            "parent": "lev-pool",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "date": "2026-12-20",
+            "time": "10:00",
+            "sessions": [
+              "practice-lev-6"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "lev-baseline",
+            "title": "Сопоставить две попытки",
+            "parent": "lev-pool",
+            "version": 1,
+            "status": "done",
+            "coach": "mira",
+            "workout": "lev-base",
+            "project": "lev-mono",
+            "priority": "2",
+            "format": "В бассейне",
+            "feedback": "Вижу разницу между попытками.",
+            "sessions": [
+              "practice-lev-6"
+            ]
+          },
+          {
+            "kind": "workout",
+            "id": "lev-today",
+            "title": "Движение в кадре",
+            "parent": "lev-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "date": "2026-12-26",
+            "time": "12:30",
+            "sessions": [
+              "practice-lev-1"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "lev-review",
+            "title": "Посмотреть разбор движения",
+            "parent": "lev-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "workout": "lev-today",
+            "project": "lev-mono",
+            "priority": "1",
+            "format": "Теория",
+            "lesson": "turn",
+            "note": "Обратите внимание на момент смены направления ласты."
+          },
+          {
+            "kind": "step",
+            "id": "lev-count",
+            "title": "Отметить повторения упражнения",
+            "parent": "lev-pool",
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "workout": "lev-today",
+            "project": "lev-arms",
+            "priority": "1",
+            "format": "На суше",
+            "metric": "TECH"
+          },
+          {
+            "kind": "workout",
+            "id": "lev-past",
+            "title": "Наблюдения у троса",
+            "parent": "lev-sea",
+            "version": 1,
+            "status": "done",
+            "coach": "ilya",
+            "date": "2026-12-25",
+            "time": "14:00",
+            "sessions": [
+              "practice-lev-1"
+            ]
+          },
+          {
+            "kind": "step",
+            "id": "lev-clip",
+            "title": "Выбрать фрагмент для обсуждения",
+            "parent": "lev-sea",
+            "version": 1,
+            "status": "done",
+            "coach": "ilya",
+            "workout": "lev-past",
+            "project": "lev-arms",
+            "priority": "2",
+            "format": "Открытая вода",
+            "lesson": "line"
+          },
+          {
+            "kind": "workout",
+            "id": "lev-later",
+            "title": "Сравнение записей",
+            "parent": "lev-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "date": "2026-12-26",
+            "time": "17:30",
+            "sessions": []
+          },
+          {
+            "kind": "step",
+            "id": "lev-compare",
+            "title": "Сравнить два фрагмента",
+            "parent": "lev-sea",
+            "version": 1,
+            "status": "active",
+            "coach": "ilya",
+            "workout": "lev-later",
+            "project": "lev-arms",
+            "priority": "3",
+            "format": "Теория"
+          }
+        ],
+        "videos": [
+          {
+            "id": "lev-film1",
+            "ownerId": "lev",
+            "author": "mira",
+            "scope": "practice-lev-1",
+            "name": "Погружение в бухте",
+            "sample": true,
+            "date": "2026-12-25"
+          },
+          {
+            "id": "lev-example",
+            "ownerId": "lev",
+            "author": "lev",
+            "scope": "lev-today",
+            "date": "2026-12-26",
+            "name": "Движение в кадре",
+            "sample": true,
+            "tag": "Посмотреть разбор движения",
+            "target": "lev-review"
+          },
+          {
+            "id": "lev-old",
+            "ownerId": "lev",
+            "author": "lev",
+            "scope": "practice-lev-25",
+            "name": "Первая запись",
+            "sample": true,
+            "date": "2026-12-01"
+          }
+        ],
+        "messages": [
+          {
+            "id": "coach-lev",
+            "author": "coach",
+            "coachId": "mira",
+            "studentId": "lev",
+            "sentAt": 1798293924863,
+            "date": "2026-12-26",
+            "text": "Лев, привет! Подойдёт утренняя группа?",
+            "read": true
+          },
+          {
+            "id": "lev-1",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "lev",
+            "sentAt": 1798295544863,
+            "date": "2026-12-26",
+            "text": "Да, мне удобно.",
+            "read": false
+          },
+          {
+            "id": "lev-2",
+            "author": "student",
+            "coachId": "mira",
+            "studentId": "lev",
+            "sentAt": 1798295724863,
+            "date": "2026-12-26",
+            "text": "Мы завтра в бассейне?",
+            "read": false
+          }
+        ],
+        "assessments": [
+          {
+            "id": "lev-score0",
+            "author": "mira",
+            "scope": "practice-lev-25",
+            "skill": "Положение рук",
+            "status": "В процессе освоения",
+            "date": "2026-12-14",
+            "text": ""
+          },
+          {
+            "id": "lev-score1",
+            "author": "ilya",
+            "scope": "practice-lev-25",
+            "skill": "Положение рук",
+            "status": "Освоен",
+            "date": "2026-12-24",
+            "text": "Сравнили обе записи."
+          }
+        ],
+        "completed": [],
+        "kits": [],
+        "programAssignments": [],
+        "assignments": [
+          {
+            "id": "lev-lesson",
+            "studentId": "lev",
+            "coachId": "mira",
+            "lessonId": "turn",
+            "note": "Выберите момент для следующего обсуждения."
+          }
+        ],
+        "connections": {
+          "mira": {
+            "studentId": "lev",
+            "status": "active",
+            "revision": 1,
+            "grants": [
+              "history",
+              "comments",
+              "planning",
+              "analytics",
+              "progress"
+            ]
+          },
+          "ilya": {
+            "studentId": "lev",
+            "status": "active",
+            "revision": 1,
+            "grants": [
+              "history",
+              "comments",
+              "planning",
+              "analytics",
+              "progress"
+            ]
+          }
+        },
+        "clipLinks": []
+      }
+    },
+    "practiceSeeded": true,
+    "coachingVersion": 7,
+    "clipLinks": [],
+    "directMessages": [
+      {
+        "id": "nika-link",
+        "date": "2026-12-26",
+        "author": "mira",
+        "recipient": "ilya",
+        "text": "#/clip/26825db1-d726-4ba1-b569-5d96d90e36a9"
+      },
+      {
+        "id": "example-dm-0",
+        "author": "admin",
+        "recipient": "mira",
+        "text": "Мира, добрый день! Пришлёте видео для встречи?",
+        "sentAt": 1798284384863,
+        "date": "2026-12-26",
+        "read": true
+      },
+      {
+        "id": "example-dm-1",
+        "author": "mira",
+        "recipient": "admin",
+        "text": "Добрый день! Вот короткая запись с занятия.",
+        "sentAt": 1798286664863,
+        "date": "2026-12-26",
+        "read": false,
+        "file": {
+          "id": "club",
+          "name": "Встреча клуба",
+          "sample": true
+        }
+      },
+      {
+        "id": "example-dm-2",
+        "author": "admin",
+        "recipient": "mira",
+        "text": "Спасибо, посмотрю!",
+        "sentAt": 1798288344863,
+        "date": "2026-12-26",
+        "read": false
+      },
+      {
+        "id": "example-dm-3",
+        "author": "lev",
+        "recipient": "admin",
+        "text": "Как записаться на встречу клуба?",
+        "sentAt": 1798289784863,
+        "date": "2026-12-26",
+        "read": false
+      },
+      {
+        "id": "example-dm-4",
+        "author": "admin",
+        "recipient": "nika",
+        "text": "Встречаемся в субботу у бассейна.",
+        "sentAt": 1798292484863,
+        "date": "2026-12-26",
+        "read": true
+      },
+      {
+        "id": "example-dm-5",
+        "author": "nika",
+        "recipient": "admin",
+        "text": "Спасибо, буду!",
+        "sentAt": 1798292904863,
+        "date": "2026-12-26",
+        "read": false
+      },
+      {
+        "id": "example-dm-6",
+        "author": "sasha",
+        "recipient": "nika",
+        "text": "Увидимся завтра?",
+        "sentAt": 1798295004863,
+        "date": "2026-12-26",
+        "read": false
+      },
+      {
+        "id": "example-dm-7",
+        "author": "ilya",
+        "recipient": "lev",
+        "text": "Увидимся на занятии!",
+        "sentAt": 1798293204863,
+        "date": "2026-12-26",
+        "read": false
+      },
+      {
+        "id": "example-dm-8",
+        "author": "admin",
+        "recipient": "sasha",
+        "text": "Саша, добро пожаловать в клуб!",
+        "sentAt": 1798291644863,
+        "date": "2026-12-26",
+        "read": false
+      }
+    ]
+  },
+  "media": []
+}
