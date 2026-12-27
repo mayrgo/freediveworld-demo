@@ -2,7 +2,7 @@
   "format": "FreeDiveWorld.demo/1",
   "kind": "sample",
   "day": "2026-12-27",
-  "savedAt": "2026-12-27T13:45:36.495Z",
+  "savedAt": "2026-12-27T14:51:09.123Z",
   "data": {
     "connections": {
       "mira": {
@@ -2089,6 +2089,99 @@
             }
           },
           {
+            "id": "example-nika-7-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-20",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-7-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "21",
+                    "time": "01:13",
+                    "id": "example-nika-7-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "18",
+                    "time": "00:56",
+                    "pause": "02:09",
+                    "id": "example-nika-7-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "24",
+                    "time": "01:22",
+                    "pause": "02:23",
+                    "id": "example-nika-7-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "13",
+                    "time": "00:54",
+                    "pause": "02:37",
+                    "id": "example-nika-7-water-r0-3",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-7-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-7-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 18,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-7-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 24,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-7-water-r0-3",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 13,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
             "id": "practice-nika-9",
             "studentId": "nika",
             "createdBy": "nika",
@@ -2249,6 +2342,231 @@
             }
           },
           {
+            "id": "example-nika-7-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-13",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:31",
+                "restBetween": "00:50",
+                "approx": true,
+                "id": "example-nika-7-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:39",
+                "restBetween": "01:00",
+                "id": "example-nika-7-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:25",
+                "restBetween": "00:45",
+                "id": "example-nika-7-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:01",
+                "restBetween": "01:30",
+                "id": "example-nika-7-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:09",
+                "restBetween": "01:40",
+                "id": "example-nika-7-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:55",
+                "restBetween": "01:25",
+                "id": "example-nika-7-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-nika-7-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:24",
+                    "id": "example-nika-7-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:41",
+                    "pause": "01:05",
+                    "id": "example-nika-7-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:50",
+                    "pause": "01:25",
+                    "id": "example-nika-7-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-7-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 84,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-7-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 101,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-7-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 110,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-6-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-11",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-6-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "21",
+                    "time": "01:20",
+                    "id": "example-nika-6-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "16",
+                    "time": "00:54",
+                    "pause": "02:08",
+                    "id": "example-nika-6-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "10",
+                    "time": "00:45",
+                    "pause": "02:22",
+                    "id": "example-nika-6-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-6-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-6-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-6-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
             "id": "practice-nika-19",
             "studentId": "nika",
             "createdBy": "nika",
@@ -2270,6 +2588,171 @@
             "equipment": [],
             "gearItems": [],
             "safety": {}
+          },
+          {
+            "id": "example-nika-6-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-06",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:32",
+                "restBetween": "00:45",
+                "id": "example-nika-6-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:40",
+                "restBetween": "00:55",
+                "id": "example-nika-6-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:26",
+                "restBetween": "00:40",
+                "id": "example-nika-6-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:02",
+                "restBetween": "01:25",
+                "id": "example-nika-6-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:10",
+                "restBetween": "01:35",
+                "id": "example-nika-6-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:56",
+                "restBetween": "01:20",
+                "id": "example-nika-6-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-6-dry",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-12-04",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-nika-6-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:27",
+                    "id": "example-nika-6-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:44",
+                    "pause": "01:05",
+                    "id": "example-nika-6-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:53",
+                    "pause": "01:25",
+                    "id": "example-nika-6-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-6-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 87,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-6-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 104,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-6-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 113,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
           },
           {
             "id": "practice-nika-25",
@@ -2352,6 +2835,1419 @@
               "buddy": "С партнёром",
               "buddyRole": "Страхующий"
             }
+          },
+          {
+            "id": "example-nika-5-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-29",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-5-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "22",
+                    "time": "01:18",
+                    "id": "example-nika-5-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "17",
+                    "time": "00:55",
+                    "pause": "02:07",
+                    "id": "example-nika-5-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "23",
+                    "time": "01:25",
+                    "pause": "02:21",
+                    "id": "example-nika-5-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "12",
+                    "time": "00:50",
+                    "pause": "02:35",
+                    "id": "example-nika-5-water-r0-3",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-5-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 22,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-5-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 17,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-5-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 23,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-5-water-r0-3",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-5-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-25",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:33",
+                "restBetween": "00:50",
+                "id": "example-nika-5-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:41",
+                "restBetween": "01:00",
+                "id": "example-nika-5-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:27",
+                "restBetween": "00:45",
+                "id": "example-nika-5-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:03",
+                "restBetween": "01:30",
+                "id": "example-nika-5-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:11",
+                "restBetween": "01:40",
+                "id": "example-nika-5-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:57",
+                "restBetween": "01:25",
+                "id": "example-nika-5-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-nika-5-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:18",
+                    "id": "example-nika-5-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:35",
+                    "pause": "01:05",
+                    "id": "example-nika-5-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:44",
+                    "pause": "01:25",
+                    "id": "example-nika-5-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-5-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 78,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-5-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 95,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-5-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 104,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-4-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-22",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-4-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "19",
+                    "time": "01:11",
+                    "id": "example-nika-4-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "14",
+                    "time": "00:49",
+                    "pause": "02:06",
+                    "id": "example-nika-4-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "11",
+                    "time": "00:45",
+                    "pause": "02:20",
+                    "id": "example-nika-4-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-4-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 19,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-4-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 14,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-4-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-4-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-18",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:31",
+                "restBetween": "00:55",
+                "id": "example-nika-4-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:39",
+                "restBetween": "01:05",
+                "id": "example-nika-4-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:25",
+                "restBetween": "00:50",
+                "id": "example-nika-4-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:01",
+                "restBetween": "01:35",
+                "id": "example-nika-4-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:09",
+                "restBetween": "01:45",
+                "id": "example-nika-4-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:55",
+                "restBetween": "01:30",
+                "id": "example-nika-4-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-nika-4-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:16",
+                    "id": "example-nika-4-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:33",
+                    "pause": "01:05",
+                    "id": "example-nika-4-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:42",
+                    "pause": "01:25",
+                    "id": "example-nika-4-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-4-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 76,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-4-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 93,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-4-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 102,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-3-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-15",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-3-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "21",
+                    "time": "01:16",
+                    "id": "example-nika-3-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "15",
+                    "time": "00:52",
+                    "pause": "02:05",
+                    "id": "example-nika-3-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "10",
+                    "time": "00:42",
+                    "pause": "02:19",
+                    "id": "example-nika-3-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-3-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-3-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-3-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-3-dry",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-13",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-nika-3-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:21",
+                    "id": "example-nika-3-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:38",
+                    "pause": "01:05",
+                    "id": "example-nika-3-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:47",
+                    "pause": "01:25",
+                    "id": "example-nika-3-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-3-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 81,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-3-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 98,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-3-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 107,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-3-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-11",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:34",
+                "restBetween": "00:50",
+                "id": "example-nika-3-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:42",
+                "restBetween": "01:00",
+                "id": "example-nika-3-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:28",
+                "restBetween": "00:45",
+                "id": "example-nika-3-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:04",
+                "restBetween": "01:30",
+                "id": "example-nika-3-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:12",
+                "restBetween": "01:40",
+                "id": "example-nika-3-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:58",
+                "restBetween": "01:25",
+                "id": "example-nika-3-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-2-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-08",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-2-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "16",
+                    "time": "00:59",
+                    "id": "example-nika-2-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "12",
+                    "time": "00:38",
+                    "pause": "02:04",
+                    "id": "example-nika-2-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "18",
+                    "time": "01:07",
+                    "pause": "02:18",
+                    "id": "example-nika-2-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "9",
+                    "time": "00:38",
+                    "pause": "02:32",
+                    "id": "example-nika-2-water-r0-3",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-2-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-2-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-2-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 18,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-2-water-r0-3",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 9,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-2-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-04",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:32",
+                "restBetween": "00:55",
+                "id": "example-nika-2-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:40",
+                "restBetween": "01:05",
+                "id": "example-nika-2-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:26",
+                "restBetween": "00:50",
+                "id": "example-nika-2-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:02",
+                "restBetween": "01:35",
+                "id": "example-nika-2-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:10",
+                "restBetween": "01:45",
+                "id": "example-nika-2-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:56",
+                "restBetween": "01:30",
+                "id": "example-nika-2-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-nika-2-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:14",
+                    "id": "example-nika-2-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:31",
+                    "pause": "01:05",
+                    "id": "example-nika-2-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:40",
+                    "pause": "01:25",
+                    "id": "example-nika-2-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-2-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 74,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-2-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 91,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-2-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 100,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-1-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-11-01",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-1-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "18",
+                    "time": "01:03",
+                    "id": "example-nika-1-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "13",
+                    "time": "00:42",
+                    "pause": "02:03",
+                    "id": "example-nika-1-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "11",
+                    "time": "00:47",
+                    "pause": "02:17",
+                    "id": "example-nika-1-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-1-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 18,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-1-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 13,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-1-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-1-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-10-28",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:33",
+                "restBetween": "00:50",
+                "approx": true,
+                "id": "example-nika-1-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:41",
+                "restBetween": "01:00",
+                "id": "example-nika-1-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:27",
+                "restBetween": "00:45",
+                "id": "example-nika-1-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:03",
+                "restBetween": "01:30",
+                "id": "example-nika-1-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:11",
+                "restBetween": "01:40",
+                "id": "example-nika-1-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:57",
+                "restBetween": "01:25",
+                "id": "example-nika-1-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-nika-1-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:16",
+                    "id": "example-nika-1-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:33",
+                    "pause": "01:05",
+                    "id": "example-nika-1-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:42",
+                    "pause": "01:25",
+                    "id": "example-nika-1-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-1-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 76,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-1-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 93,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-1-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 102,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-0-water",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-10-25",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-nika-0-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "15",
+                    "time": "00:58",
+                    "id": "example-nika-0-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "11",
+                    "time": "00:39",
+                    "pause": "02:02",
+                    "id": "example-nika-0-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "8",
+                    "time": "00:35",
+                    "pause": "02:16",
+                    "id": "example-nika-0-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-0-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-0-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-0-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-0-dry",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-10-24",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-nika-0-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:10",
+                    "id": "example-nika-0-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:27",
+                    "pause": "01:05",
+                    "id": "example-nika-0-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:36",
+                    "pause": "01:25",
+                    "id": "example-nika-0-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-nika-0-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 70,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-0-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 87,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-nika-0-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 96,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-nika-0-pool",
+            "studentId": "nika",
+            "createdBy": "nika",
+            "date": "2026-10-22",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:35",
+                "restBetween": "00:55",
+                "id": "example-nika-0-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:43",
+                "restBetween": "01:05",
+                "id": "example-nika-0-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "4",
+                "segmentTime": "00:29",
+                "restBetween": "00:50",
+                "id": "example-nika-0-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:05",
+                "restBetween": "01:35",
+                "id": "example-nika-0-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:13",
+                "restBetween": "01:45",
+                "id": "example-nika-0-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:59",
+                "restBetween": "01:30",
+                "id": "example-nika-0-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
           }
         ],
         "work": [
@@ -3385,7 +5281,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798378356494,
+            "sentAt": 1798382289122,
             "date": "2026-12-27",
             "text": "Мира, привет!",
             "read": true
@@ -3395,7 +5291,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798378416494,
+            "sentAt": 1798382349122,
             "date": "2026-12-27",
             "text": "Посмотришь разворот?",
             "read": true,
@@ -3415,7 +5311,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798378596494,
+            "sentAt": 1798382529122,
             "date": "2026-12-27",
             "text": "Ты про эту тренировку?\n#/student/nika/session/practice-nika-1",
             "read": true
@@ -3425,7 +5321,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798378716494,
+            "sentAt": 1798382649122,
             "date": "2026-12-27",
             "text": "Да, второй заплыв.",
             "read": false
@@ -3435,7 +5331,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798378776494,
+            "sentAt": 1798382709122,
             "date": "2026-12-27",
             "text": "Отметила момент, который хотела обсудить.",
             "read": false
@@ -3604,7 +5500,7 @@
         },
         "clipLinks": [
           {
-            "id": "ced020f7-199c-491e-b894-6ea1729576ca",
+            "id": "bce04a36-96e8-4973-89d4-b698de54ce1a",
             "clip": {
               "video": "nika-example",
               "from": 4,
@@ -3812,6 +5708,82 @@
             }
           },
           {
+            "id": "example-lev-7-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-19",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-7-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "15",
+                    "time": "00:51",
+                    "id": "example-lev-7-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "22",
+                    "time": "01:12",
+                    "pause": "01:58",
+                    "id": "example-lev-7-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "11",
+                    "time": "00:40",
+                    "pause": "02:12",
+                    "id": "example-lev-7-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-7-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-7-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 22,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-7-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
             "id": "practice-lev-9",
             "studentId": "lev",
             "createdBy": "lev",
@@ -3972,6 +5944,230 @@
             }
           },
           {
+            "id": "example-lev-7-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-12",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:33",
+                "restBetween": "00:50",
+                "id": "example-lev-7-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:41",
+                "restBetween": "01:00",
+                "id": "example-lev-7-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:27",
+                "restBetween": "00:45",
+                "id": "example-lev-7-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:03",
+                "restBetween": "01:30",
+                "id": "example-lev-7-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:11",
+                "restBetween": "01:40",
+                "id": "example-lev-7-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:57",
+                "restBetween": "01:25",
+                "id": "example-lev-7-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-lev-7-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:18",
+                    "id": "example-lev-7-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:35",
+                    "pause": "01:05",
+                    "id": "example-lev-7-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:44",
+                    "pause": "01:25",
+                    "id": "example-lev-7-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-7-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 78,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-7-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 95,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-7-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 104,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-6-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-10",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-6-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "17",
+                    "time": "00:59",
+                    "id": "example-lev-6-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "14",
+                    "time": "00:53",
+                    "pause": "01:57",
+                    "id": "example-lev-6-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "19",
+                    "time": "00:58",
+                    "pause": "02:11",
+                    "id": "example-lev-6-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-6-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 17,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-6-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 14,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-6-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 19,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
             "id": "practice-lev-19",
             "studentId": "lev",
             "createdBy": "lev",
@@ -3993,6 +6189,171 @@
             "equipment": [],
             "gearItems": [],
             "safety": {}
+          },
+          {
+            "id": "example-lev-6-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-06",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:34",
+                "restBetween": "00:45",
+                "id": "example-lev-6-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:42",
+                "restBetween": "00:55",
+                "id": "example-lev-6-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:28",
+                "restBetween": "00:40",
+                "id": "example-lev-6-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:04",
+                "restBetween": "01:25",
+                "id": "example-lev-6-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:12",
+                "restBetween": "01:35",
+                "id": "example-lev-6-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:58",
+                "restBetween": "01:20",
+                "id": "example-lev-6-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-6-dry",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-12-04",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-lev-6-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:21",
+                    "id": "example-lev-6-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:38",
+                    "pause": "01:05",
+                    "id": "example-lev-6-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:47",
+                    "pause": "01:25",
+                    "id": "example-lev-6-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-6-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 81,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-6-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 98,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-6-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 107,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
           },
           {
             "id": "practice-lev-25",
@@ -4075,6 +6436,1384 @@
               "buddy": "С партнёром",
               "buddyRole": "Страхующий"
             }
+          },
+          {
+            "id": "example-lev-5-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-29",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-5-water-e0",
+                "rows": [
+                  {
+                    "tech": "Биласты",
+                    "depth": "21",
+                    "time": "01:13",
+                    "id": "example-lev-5-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "16",
+                    "time": "01:05",
+                    "pause": "01:56",
+                    "id": "example-lev-5-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "12",
+                    "time": "00:51",
+                    "pause": "02:10",
+                    "id": "example-lev-5-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-5-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 21,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-5-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-5-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-5-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-26",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:35",
+                "restBetween": "00:50",
+                "id": "example-lev-5-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:43",
+                "restBetween": "01:00",
+                "id": "example-lev-5-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:29",
+                "restBetween": "00:45",
+                "id": "example-lev-5-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:05",
+                "restBetween": "01:30",
+                "id": "example-lev-5-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:13",
+                "restBetween": "01:40",
+                "id": "example-lev-5-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:59",
+                "restBetween": "01:25",
+                "id": "example-lev-5-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-lev-5-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:12",
+                    "id": "example-lev-5-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:29",
+                    "pause": "01:05",
+                    "id": "example-lev-5-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:38",
+                    "pause": "01:25",
+                    "id": "example-lev-5-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-5-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 72,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-5-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 89,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-5-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 98,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-4-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-22",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-4-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "14",
+                    "time": "00:55",
+                    "id": "example-lev-4-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "18",
+                    "time": "01:02",
+                    "pause": "01:55",
+                    "id": "example-lev-4-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "11",
+                    "time": "00:46",
+                    "pause": "02:09",
+                    "id": "example-lev-4-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-4-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 14,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-4-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 18,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-4-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-4-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-19",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:33",
+                "restBetween": "00:55",
+                "id": "example-lev-4-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:41",
+                "restBetween": "01:05",
+                "id": "example-lev-4-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:27",
+                "restBetween": "00:50",
+                "id": "example-lev-4-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:03",
+                "restBetween": "01:35",
+                "id": "example-lev-4-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:11",
+                "restBetween": "01:45",
+                "id": "example-lev-4-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:57",
+                "restBetween": "01:30",
+                "id": "example-lev-4-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-lev-4-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:10",
+                    "id": "example-lev-4-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:27",
+                    "pause": "01:05",
+                    "id": "example-lev-4-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:36",
+                    "pause": "01:25",
+                    "id": "example-lev-4-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-4-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 70,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-4-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 87,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-4-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 96,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-3-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-15",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-3-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "12",
+                    "time": "00:48",
+                    "id": "example-lev-3-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "16",
+                    "time": "00:57",
+                    "pause": "01:54",
+                    "id": "example-lev-3-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "8",
+                    "time": "00:34",
+                    "pause": "02:08",
+                    "id": "example-lev-3-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-3-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 12,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-3-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-3-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-3-dry",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-14",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-lev-3-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:15",
+                    "id": "example-lev-3-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:32",
+                    "pause": "01:05",
+                    "id": "example-lev-3-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:41",
+                    "pause": "01:25",
+                    "id": "example-lev-3-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-3-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 75,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-3-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 92,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-3-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 101,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-3-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-12",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:36",
+                "restBetween": "00:50",
+                "id": "example-lev-3-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:44",
+                "restBetween": "01:00",
+                "id": "example-lev-3-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:30",
+                "restBetween": "00:45",
+                "id": "example-lev-3-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:06",
+                "restBetween": "01:30",
+                "id": "example-lev-3-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:14",
+                "restBetween": "01:40",
+                "id": "example-lev-3-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:00",
+                "restBetween": "01:25",
+                "id": "example-lev-3-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-2-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-08",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-2-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "15",
+                    "time": "01:01",
+                    "id": "example-lev-2-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "10",
+                    "time": "00:39",
+                    "pause": "01:53",
+                    "id": "example-lev-2-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "20",
+                    "time": "01:09",
+                    "pause": "02:07",
+                    "id": "example-lev-2-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-2-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 15,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-2-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 10,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-2-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 20,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-2-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-05",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:34",
+                "restBetween": "00:55",
+                "id": "example-lev-2-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:42",
+                "restBetween": "01:05",
+                "id": "example-lev-2-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:28",
+                "restBetween": "00:50",
+                "id": "example-lev-2-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:04",
+                "restBetween": "01:35",
+                "id": "example-lev-2-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:12",
+                "restBetween": "01:45",
+                "id": "example-lev-2-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:58",
+                "restBetween": "01:30",
+                "id": "example-lev-2-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-lev-2-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:08",
+                    "id": "example-lev-2-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:25",
+                    "pause": "01:05",
+                    "id": "example-lev-2-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:34",
+                    "pause": "01:25",
+                    "id": "example-lev-2-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-2-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 68,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-2-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 85,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-2-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 94,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-1-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-11-01",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-1-water-e0",
+                "rows": [
+                  {
+                    "tech": "Биласты",
+                    "depth": "18",
+                    "time": "01:01",
+                    "id": "example-lev-1-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "14",
+                    "time": "00:58",
+                    "pause": "01:52",
+                    "id": "example-lev-1-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "11",
+                    "time": "00:46",
+                    "pause": "02:06",
+                    "id": "example-lev-1-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-1-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 18,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-1-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 14,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-1-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-1-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-10-29",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:35",
+                "restBetween": "00:50",
+                "id": "example-lev-1-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:43",
+                "restBetween": "01:00",
+                "id": "example-lev-1-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:29",
+                "restBetween": "00:45",
+                "id": "example-lev-1-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:05",
+                "restBetween": "01:30",
+                "id": "example-lev-1-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:13",
+                "restBetween": "01:40",
+                "id": "example-lev-1-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "00:59",
+                "restBetween": "01:25",
+                "id": "example-lev-1-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "sta",
+                "id": "example-lev-1-pool-e6",
+                "rows": [
+                  {
+                    "time": "01:10",
+                    "id": "example-lev-1-pool-r6-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:27",
+                    "pause": "01:05",
+                    "id": "example-lev-1-pool-r6-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:36",
+                    "pause": "01:25",
+                    "id": "example-lev-1-pool-r6-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-1-pool-r6-0",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 70,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-1-pool-r6-1",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 87,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-1-pool-r6-2",
+                "discipline": "STA",
+                "environment": "pool",
+                "value": 96,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-0-water",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-10-25",
+            "discipline": "CWT",
+            "exercises": [
+              {
+                "k": "depth",
+                "id": "example-lev-0-water-e0",
+                "rows": [
+                  {
+                    "tech": "По тросу руками",
+                    "depth": "11",
+                    "time": "00:42",
+                    "id": "example-lev-0-water-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Биласты",
+                    "depth": "16",
+                    "time": "00:56",
+                    "pause": "01:51",
+                    "id": "example-lev-0-water-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "tech": "Без ласт",
+                    "depth": "8",
+                    "time": "00:30",
+                    "pause": "02:05",
+                    "id": "example-lev-0-water-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-0-water-r0-0",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 11,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-0-water-r0-1",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 16,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-0-water-r0-2",
+                "discipline": "CWT",
+                "environment": "sea",
+                "value": 8,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "sea",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-0-dry",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-10-24",
+            "discipline": "STA",
+            "exercises": [
+              {
+                "k": "sta",
+                "id": "example-lev-0-dry-e0",
+                "rows": [
+                  {
+                    "time": "01:04",
+                    "id": "example-lev-0-dry-r0-0",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:21",
+                    "pause": "01:05",
+                    "id": "example-lev-0-dry-r0-1",
+                    "source": "manual",
+                    "verification": "unverified"
+                  },
+                  {
+                    "time": "01:30",
+                    "pause": "01:25",
+                    "id": "example-lev-0-dry-r0-2",
+                    "source": "manual",
+                    "verification": "unverified"
+                  }
+                ],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [
+              {
+                "id": "example-lev-0-dry-r0-0",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 64,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-0-dry-r0-1",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 81,
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "id": "example-lev-0-dry-r0-2",
+                "discipline": "STA",
+                "environment": "dry",
+                "value": 90,
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "notes": "",
+            "comments": [],
+            "environment": "dry",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
+          },
+          {
+            "id": "example-lev-0-pool",
+            "studentId": "lev",
+            "createdBy": "lev",
+            "date": "2026-10-22",
+            "discipline": "DYN",
+            "exercises": [
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:37",
+                "restBetween": "00:55",
+                "id": "example-lev-0-pool-e0",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:45",
+                "restBetween": "01:05",
+                "id": "example-lev-0-pool-e1",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "25",
+                "n": "3",
+                "segmentTime": "00:31",
+                "restBetween": "00:50",
+                "id": "example-lev-0-pool-e2",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Биласты",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:07",
+                "restBetween": "01:35",
+                "id": "example-lev-0-pool-e3",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Без ласт",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:15",
+                "restBetween": "01:45",
+                "id": "example-lev-0-pool-e4",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              },
+              {
+                "k": "dyn",
+                "series": true,
+                "tech": "Моноласта",
+                "meters": "50",
+                "n": "2",
+                "segmentTime": "01:01",
+                "restBetween": "01:30",
+                "id": "example-lev-0-pool-e5",
+                "rows": [],
+                "source": "manual",
+                "verification": "unverified"
+              }
+            ],
+            "attempts": [],
+            "notes": "",
+            "comments": [],
+            "environment": "pool",
+            "context": {},
+            "safety": {},
+            "gearItems": [],
+            "equipment": []
           }
         ],
         "work": [
@@ -5110,7 +8849,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798375476494,
+            "sentAt": 1798379409122,
             "date": "2026-12-27",
             "text": "Лев, привет! Подойдёт утренняя группа?",
             "read": true
@@ -5120,7 +8859,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798377096494,
+            "sentAt": 1798381029122,
             "date": "2026-12-27",
             "text": "Да, мне удобно.",
             "read": false
@@ -5130,7 +8869,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798377276494,
+            "sentAt": 1798381209122,
             "date": "2026-12-27",
             "text": "Мы завтра в бассейне?",
             "read": false
@@ -5262,14 +9001,14 @@
         "date": "2026-12-27",
         "author": "mira",
         "recipient": "ilya",
-        "text": "#/clip/ced020f7-199c-491e-b894-6ea1729576ca"
+        "text": "#/clip/bce04a36-96e8-4973-89d4-b698de54ce1a"
       },
       {
         "id": "example-dm-0",
         "author": "admin",
         "recipient": "mira",
         "text": "Мира, добрый день! Пришлёте видео для встречи?",
-        "sentAt": 1798365936494,
+        "sentAt": 1798369869122,
         "date": "2026-12-27",
         "read": true
       },
@@ -5278,7 +9017,7 @@
         "author": "mira",
         "recipient": "admin",
         "text": "Добрый день! Вот короткая запись с занятия.",
-        "sentAt": 1798368216494,
+        "sentAt": 1798372149122,
         "date": "2026-12-27",
         "read": false,
         "file": {
@@ -5292,7 +9031,7 @@
         "author": "admin",
         "recipient": "mira",
         "text": "Спасибо, посмотрю!",
-        "sentAt": 1798369896494,
+        "sentAt": 1798373829122,
         "date": "2026-12-27",
         "read": false
       },
@@ -5301,7 +9040,7 @@
         "author": "lev",
         "recipient": "admin",
         "text": "Как записаться на встречу клуба?",
-        "sentAt": 1798371336494,
+        "sentAt": 1798375269122,
         "date": "2026-12-27",
         "read": false
       },
@@ -5310,7 +9049,7 @@
         "author": "admin",
         "recipient": "nika",
         "text": "Встречаемся в субботу у бассейна.",
-        "sentAt": 1798374036494,
+        "sentAt": 1798377969122,
         "date": "2026-12-27",
         "read": true
       },
@@ -5319,7 +9058,7 @@
         "author": "nika",
         "recipient": "admin",
         "text": "Спасибо, буду!",
-        "sentAt": 1798374456494,
+        "sentAt": 1798378389122,
         "date": "2026-12-27",
         "read": false
       },
@@ -5328,7 +9067,7 @@
         "author": "sasha",
         "recipient": "nika",
         "text": "Увидимся завтра?",
-        "sentAt": 1798376556494,
+        "sentAt": 1798380489122,
         "date": "2026-12-27",
         "read": false
       },
@@ -5337,7 +9076,7 @@
         "author": "ilya",
         "recipient": "lev",
         "text": "Увидимся на занятии!",
-        "sentAt": 1798374756494,
+        "sentAt": 1798378689122,
         "date": "2026-12-27",
         "read": false
       },
@@ -5346,7 +9085,7 @@
         "author": "admin",
         "recipient": "sasha",
         "text": "Саша, добро пожаловать в клуб!",
-        "sentAt": 1798373196494,
+        "sentAt": 1798377129122,
         "date": "2026-12-27",
         "read": false
       }
