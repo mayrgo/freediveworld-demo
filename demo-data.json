@@ -2,7 +2,7 @@
   "format": "FreeDiveWorld.demo/1",
   "kind": "sample",
   "day": "2026-12-27",
-  "savedAt": "2026-12-26T22:37:35.963Z",
+  "savedAt": "2026-12-27T12:41:07.737Z",
   "data": {
     "connections": {
       "mira": {
@@ -1304,7 +1304,85 @@
         "programAssignments": [],
         "completed": [],
         "messages": [],
-        "clipLinks": []
+        "clipLinks": [],
+        "templates": [
+          {
+            "id": "mira-turns",
+            "version": 1,
+            "kind": "workout",
+            "title": "Разворот у бортика",
+            "days": [
+              {
+                "offset": 0,
+                "title": "Разворот у бортика",
+                "format": "В бассейне",
+                "tasks": [
+                  {
+                    "title": "Посмотреть пример разворота",
+                    "lesson": "turn"
+                  },
+                  {
+                    "title": "Выбрать два фрагмента для сравнения",
+                    "lesson": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mira-film",
+            "version": 1,
+            "kind": "workout",
+            "title": "Видеоразбор с тренером",
+            "days": [
+              {
+                "offset": 0,
+                "title": "Видеоразбор с тренером",
+                "format": "Теория",
+                "tasks": [
+                  {
+                    "title": "Выбрать кадр для разбора",
+                    "lesson": "frame"
+                  },
+                  {
+                    "title": "Оставить вопрос с отметкой времени",
+                    "lesson": ""
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mira-week",
+            "version": 1,
+            "kind": "plan",
+            "title": "Техника и видеоразбор",
+            "days": [
+              {
+                "offset": 0,
+                "title": "Работа в моноласте",
+                "format": "В бассейне",
+                "tasks": [
+                  {
+                    "title": "Сравнить две попытки",
+                    "lesson": "turn"
+                  }
+                ]
+              },
+              {
+                "offset": 3,
+                "title": "Разбор записи",
+                "format": "Теория",
+                "tasks": [
+                  {
+                    "title": "Обсудить с тренером один фрагмент",
+                    "lesson": "frame"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       "ilya": {
         "ownerId": "ilya",
@@ -2285,8 +2363,8 @@
               "nika-mono",
               "nika-arms"
             ],
-            "start": "2026-12-13",
-            "end": "2026-12-30",
+            "start": "2026-12-20",
+            "end": "2027-01-03",
             "notice": true
           },
           {
@@ -2300,8 +2378,8 @@
             "projects": [
               "nika-arms"
             ],
-            "start": "2026-12-19",
-            "end": "2027-01-04"
+            "start": "2026-11-30",
+            "end": "2026-12-18"
           },
           {
             "kind": "plan",
@@ -2380,21 +2458,19 @@
           {
             "kind": "workout",
             "id": "nika-today",
-            "title": "Движение в кадре",
+            "title": "Разворот в моноласте",
             "parent": "nika-pool",
             "version": 1,
             "status": "active",
             "coach": "mira",
             "date": "2026-12-27",
             "time": "10:00",
-            "sessions": [
-              "practice-nika-1"
-            ]
+            "sessions": []
           },
           {
             "kind": "step",
             "id": "nika-review",
-            "title": "Посмотреть разбор движения",
+            "title": "Сравнить два разворота",
             "parent": "nika-pool",
             "version": 1,
             "status": "active",
@@ -2404,12 +2480,12 @@
             "priority": "1",
             "format": "Теория",
             "lesson": "turn",
-            "note": "Обратите внимание на момент смены направления ласты."
+            "note": "Выбери момент, где лучше всего видно движение ласты."
           },
           {
             "kind": "step",
             "id": "nika-count",
-            "title": "Отметить повторения упражнения",
+            "title": "Записать число повторений",
             "parent": "nika-pool",
             "version": 1,
             "status": "active",
@@ -2417,17 +2493,17 @@
             "workout": "nika-today",
             "project": "nika-arms",
             "priority": "1",
-            "format": "На суше",
+            "format": "В бассейне",
             "metric": "TECH"
           },
           {
             "kind": "workout",
             "id": "nika-past",
-            "title": "Наблюдения у троса",
-            "parent": "nika-sea",
+            "title": "Положение рук у троса",
+            "parent": "nika-pool",
             "version": 1,
             "status": "active",
-            "coach": "ilya",
+            "coach": "mira",
             "date": "2026-12-26",
             "time": "14:00",
             "sessions": [
@@ -2438,15 +2514,15 @@
             "kind": "step",
             "id": "nika-clip",
             "title": "Выбрать фрагмент для обсуждения",
-            "parent": "nika-sea",
+            "parent": "nika-pool",
             "version": 1,
             "status": "active",
-            "coach": "ilya",
+            "coach": "mira",
             "workout": "nika-past",
             "project": "nika-arms",
             "priority": "2",
             "format": "Открытая вода",
-            "lesson": "line"
+            "lesson": ""
           },
           {
             "kind": "workout",
@@ -2454,9 +2530,9 @@
             "title": "Сравнение записей",
             "parent": "nika-sea",
             "version": 1,
-            "status": "active",
+            "status": "done",
             "coach": "ilya",
-            "date": "2026-12-27",
+            "date": "2026-12-15",
             "time": "17:30",
             "sessions": []
           },
@@ -2466,12 +2542,37 @@
             "title": "Сравнить два фрагмента",
             "parent": "nika-sea",
             "version": 1,
-            "status": "active",
+            "status": "done",
             "coach": "ilya",
             "workout": "nika-later",
             "project": "nika-arms",
             "priority": "3",
             "format": "Теория"
+          },
+          {
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "parent": "nika-pool",
+            "kind": "workout",
+            "id": "nika-next",
+            "title": "Съёмка разворота",
+            "date": "2026-12-28",
+            "time": "",
+            "sessions": []
+          },
+          {
+            "version": 1,
+            "status": "active",
+            "coach": "mira",
+            "parent": "nika-pool",
+            "kind": "step",
+            "id": "nika-angle",
+            "workout": "nika-next",
+            "project": "nika-mono",
+            "priority": "2",
+            "format": "В бассейне",
+            "title": "Выбрать ракурс вместе с тренером"
           }
         ],
         "videos": [
@@ -2511,7 +2612,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798323875962,
+            "sentAt": 1798374487737,
             "date": "2026-12-27",
             "text": "Мира, привет!",
             "read": true
@@ -2521,7 +2622,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798323935962,
+            "sentAt": 1798374547737,
             "date": "2026-12-27",
             "text": "Посмотришь разворот?",
             "read": true,
@@ -2541,7 +2642,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798324115962,
+            "sentAt": 1798374727737,
             "date": "2026-12-27",
             "text": "Ты про эту тренировку?\n#/student/nika/session/practice-nika-1",
             "read": true
@@ -2551,7 +2652,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798324235962,
+            "sentAt": 1798374847737,
             "date": "2026-12-27",
             "text": "Да, второй заплыв.",
             "read": false
@@ -2561,7 +2662,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "nika",
-            "sentAt": 1798324295962,
+            "sentAt": 1798374907737,
             "date": "2026-12-27",
             "text": "Отметила момент, который хотела обсудить.",
             "read": false
@@ -2730,12 +2831,25 @@
         },
         "clipLinks": [
           {
-            "id": "fd33370e-d264-4b3c-bdb6-1e6779d70e44",
+            "id": "288744a2-715a-4cb4-b089-c2051acdf6fd",
             "clip": {
               "video": "nika-example",
               "from": 4,
               "to": 10
             }
+          }
+        ],
+        "schoolPass": "wave",
+        "bookings": [
+          {
+            "id": "nika-group",
+            "school": "wave",
+            "workout": "nika-today",
+            "date": "2026-12-27",
+            "time": "10:00",
+            "place": "Волна",
+            "instructor": "mira",
+            "kind": "Группа"
           }
         ]
       },
@@ -3467,7 +3581,7 @@
             "author": "coach",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798320995962,
+            "sentAt": 1798371607737,
             "date": "2026-12-27",
             "text": "Лев, привет! Подойдёт утренняя группа?",
             "read": true
@@ -3477,7 +3591,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798322615962,
+            "sentAt": 1798373227737,
             "date": "2026-12-27",
             "text": "Да, мне удобно.",
             "read": false
@@ -3487,7 +3601,7 @@
             "author": "student",
             "coachId": "mira",
             "studentId": "lev",
-            "sentAt": 1798322795962,
+            "sentAt": 1798373407737,
             "date": "2026-12-27",
             "text": "Мы завтра в бассейне?",
             "read": false
@@ -3619,15 +3733,15 @@
         "date": "2026-12-27",
         "author": "mira",
         "recipient": "ilya",
-        "text": "#/clip/fd33370e-d264-4b3c-bdb6-1e6779d70e44"
+        "text": "#/clip/288744a2-715a-4cb4-b089-c2051acdf6fd"
       },
       {
         "id": "example-dm-0",
         "author": "admin",
         "recipient": "mira",
         "text": "Мира, добрый день! Пришлёте видео для встречи?",
-        "sentAt": 1798311455962,
-        "date": "2026-12-26",
+        "sentAt": 1798362067737,
+        "date": "2026-12-27",
         "read": true
       },
       {
@@ -3635,8 +3749,8 @@
         "author": "mira",
         "recipient": "admin",
         "text": "Добрый день! Вот короткая запись с занятия.",
-        "sentAt": 1798313735962,
-        "date": "2026-12-26",
+        "sentAt": 1798364347737,
+        "date": "2026-12-27",
         "read": false,
         "file": {
           "id": "club",
@@ -3649,7 +3763,7 @@
         "author": "admin",
         "recipient": "mira",
         "text": "Спасибо, посмотрю!",
-        "sentAt": 1798315415962,
+        "sentAt": 1798366027737,
         "date": "2026-12-27",
         "read": false
       },
@@ -3658,7 +3772,7 @@
         "author": "lev",
         "recipient": "admin",
         "text": "Как записаться на встречу клуба?",
-        "sentAt": 1798316855962,
+        "sentAt": 1798367467737,
         "date": "2026-12-27",
         "read": false
       },
@@ -3667,7 +3781,7 @@
         "author": "admin",
         "recipient": "nika",
         "text": "Встречаемся в субботу у бассейна.",
-        "sentAt": 1798319555962,
+        "sentAt": 1798370167737,
         "date": "2026-12-27",
         "read": true
       },
@@ -3676,7 +3790,7 @@
         "author": "nika",
         "recipient": "admin",
         "text": "Спасибо, буду!",
-        "sentAt": 1798319975962,
+        "sentAt": 1798370587737,
         "date": "2026-12-27",
         "read": false
       },
@@ -3685,7 +3799,7 @@
         "author": "sasha",
         "recipient": "nika",
         "text": "Увидимся завтра?",
-        "sentAt": 1798322075962,
+        "sentAt": 1798372687737,
         "date": "2026-12-27",
         "read": false
       },
@@ -3694,7 +3808,7 @@
         "author": "ilya",
         "recipient": "lev",
         "text": "Увидимся на занятии!",
-        "sentAt": 1798320275962,
+        "sentAt": 1798370887737,
         "date": "2026-12-27",
         "read": false
       },
@@ -3703,12 +3817,13 @@
         "author": "admin",
         "recipient": "sasha",
         "text": "Саша, добро пожаловать в клуб!",
-        "sentAt": 1798318715962,
+        "sentAt": 1798369327737,
         "date": "2026-12-27",
         "read": false
       }
     ],
-    "gearSeeded": true
+    "gearSeeded": true,
+    "scheduleMode": "manual"
   },
   "media": []
 }
